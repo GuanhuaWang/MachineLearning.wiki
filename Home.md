@@ -6,6 +6,7 @@ We implement basic Machine Learning method using python.
 * Logistic Regression
 * Back Propagation Neural Network
 * Linear Regression
+* Ridge Regression
 * Least Square Classification
 * Support Vector Machine (SVM)
 * Start implementing Decision Tree
